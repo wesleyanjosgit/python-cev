@@ -1,0 +1,8 @@
+n1 = int(input('Digite um número: '))
+print(type(n1))
+n2 = int(input('Digite uoutro número: '))
+print(type(n2))
+print('Valores digitados ', n1, ' e ', n2)
+s = int(n1 + n2)
+print('A soma deles é ', s)
+print('A soma entre {} e {} vale {} '.format(n1, n2, s) )
