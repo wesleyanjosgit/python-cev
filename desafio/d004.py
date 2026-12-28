@@ -1,0 +1,5 @@
+scan = input('Digite algo: ')
+print(type(scan))
+print(scan.isnumeric())
+print(scan.isalpha())
+print(scan.isalnum())
